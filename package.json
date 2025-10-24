@@ -1,0 +1,29 @@
+{
+  "name": "kuas-website-clone",
+  "version": "1.0.0",
+  "description": "Complete pixel-perfect replica of the Kyoto University of Advanced Science (KUAS) website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 test-server.py",
+    "start": "python3 test-server.py",
+    "serve": "python3 server.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/kuas-website-clone.git"
+  },
+  "keywords": [
+    "kuas",
+    "university",
+    "website",
+    "education",
+    "kyoto",
+    "japan",
+    "static-site"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "homepage": "https://kuas-website-clone.vercel.app",
+  "devDependencies": {},
+  "dependencies": {}
+}

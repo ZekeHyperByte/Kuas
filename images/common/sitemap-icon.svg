@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="長方形_8148" data-name="長方形 8148" width="40" height="40" transform="translate(-1663 -71)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="マスクグループ_28" data-name="マスクグループ 28" transform="translate(1663 71)" clip-path="url(#clip-path)">
+    <g id="グループ_23393" data-name="グループ 23393" transform="translate(3 2.48)">
+      <rect id="長方形_8145" data-name="長方形 8145" width="13" height="2" rx="1" transform="translate(-1660 -62)" fill="#009a5b"/>
+      <rect id="長方形_8146" data-name="長方形 8146" width="13" height="2" rx="1" transform="translate(-1660 -54)" fill="#009a5b"/>
+      <rect id="長方形_8147" data-name="長方形 8147" width="20" height="2" rx="1" transform="translate(-1660 -46)" fill="#009a5b"/>
+      <path id="合体_4" data-name="合体 4" d="M14.492,15.089a.593.593,0,0,1-.421-.175L9.74,10.583a5.972,5.972,0,1,1,.844-.844l4.331,4.331a.6.6,0,0,1-.42,1.019ZM1.193,5.966A4.773,4.773,0,1,0,5.966,1.193,4.779,4.779,0,0,0,1.193,5.966Z" transform="matrix(0.966, 0.259, -0.259, 0.966, -1643.095, -64.48)" fill="#009a5b" stroke="#009a5c" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

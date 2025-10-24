@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="長方形_8079" data-name="長方形 8079" width="32" height="32" transform="translate(-2202 -579)" fill="none" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <rect id="長方形_8076" data-name="長方形 8076" width="26.667" height="26.667" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="マスクグループ_25" data-name="マスクグループ 25" transform="translate(2202 579)" clip-path="url(#clip-path)">
+    <g id="グループ_23337" data-name="グループ 23337" transform="translate(-2199.333 -576.333)">
+      <g id="グループ_23336" data-name="グループ 23336" clip-path="url(#clip-path-2)">
+        <path id="パス_8855" data-name="パス 8855" d="M26.667,13.333A13.333,13.333,0,1,0,10.112,26.274V17.408H7.363V13.333h2.749V11.578c0-4.538,2.054-6.642,6.509-6.642a14.7,14.7,0,0,1,2.9.331V8.961c-.315-.033-.861-.05-1.54-.05-2.186,0-3.031.828-3.031,2.981v1.441H19.3l-.748,4.074H14.949v9.161A13.335,13.335,0,0,0,26.667,13.333" fill="#0866ff"/>
+        <path id="パス_8856" data-name="パス 8856" d="M149.247,105.02l.748-4.074H145.64V99.5c0-2.153.845-2.981,3.031-2.981.679,0,1.226.017,1.54.05V92.879a14.7,14.7,0,0,0-2.9-.331c-4.455,0-6.509,2.1-6.509,6.642v1.756h-2.749v4.074H140.8v8.866a13.408,13.408,0,0,0,4.836.295V105.02Z" transform="translate(-130.691 -87.612)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

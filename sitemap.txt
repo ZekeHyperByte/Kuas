@@ -1,0 +1,91 @@
+KUAS WEBSITE SITEMAP
+====================
+
+HOMEPAGE
+--------
+/ - Homepage
+
+ABOUT KUAS
+----------
+/about/ - About KUAS Overview
+/about/vision - Vision & Philosophy
+/about/history - History
+/about/partners - Partner Universities
+/about/message - President's Message
+
+NEWSROOM
+--------
+/newsroom/ - News & Topics
+/newsroom/events - Events & Information Sessions
+/newsroom/latest - Latest Updates
+
+ACADEMICS
+---------
+/academics/ - Academics Overview
+/academics/undergraduate - Undergraduate Programs Overview
+/academics/undergraduate/engineering - Engineering
+/academics/undergraduate/bioenvironmental - Bioenvironmental Sciences
+/academics/undergraduate/business - Global Business and Economics
+/academics/graduate - Graduate Programs Overview
+/academics/graduate/engineering-masters - Engineering (Master's)
+/academics/graduate/engineering-doctoral - Engineering (Doctoral)
+
+FACULTY & RESEARCH
+------------------
+/faculty/ - Faculty Overview
+/faculty/engineering - Engineering Faculty
+/faculty/bioenvironmental - Bioenvironmental Sciences Faculty
+/faculty/business - Business Faculty
+/research/ - Research Overview
+/research/projects - Research Projects
+
+STUDENT LIFE
+------------
+/student-life/ - Student Life Overview
+/student-life/campus - Campus Facilities
+/student-life/dormitory-uzumasa - Uzumasa Dormitory
+/student-life/dormitory-kameoka - Kameoka Dormitory
+/student-life/clubs - Clubs & Activities
+/student-life/kyoto-guide - Kyoto Area Guide
+/student-life/support - Student Support Services
+
+ADMISSION & AID
+---------------
+/admission/ - Admission Overview
+/admission/undergraduate - Undergraduate Admission
+/admission/graduate - Graduate Admission
+/admission/international - International Students
+/admission/schedule - Application Schedule
+/admission/eligibility - Eligibility Requirements
+/admission/tuition - Tuition & Fees
+/admission/scholarship - Scholarships & Financial Aid
+/admission/application-process - Application Process
+/admission/requirements - Application Requirements
+
+DOWNLOADS
+---------
+/downloads/ - Downloads Overview
+/downloads/prospectus - Prospectuses
+/downloads/brochures - Brochures
+/downloads/application-forms - Application Forms
+
+LOCATION
+--------
+/location/ - Location Overview
+/location/campus-map - Campus Maps
+/location/access - Access Information
+/location/airport-access - Airport Access
+
+CONTACT & FAQ
+-------------
+/contact/ - Contact Information
+/contact/inquiry - Inquiry Form
+/faq/ - FAQ Overview
+/faq/admission - Admission FAQ
+/faq/student-life - Student Life FAQ
+
+PORTALS
+-------
+/portal/admitted-students - Portal for Admitted Students
+/portal/current-students - Portal for Current Students
+/portal/global-representatives - Global Representatives Directory

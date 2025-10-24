@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "name": "kuas-website-clone",
+  "builds": [
+    {
+      "src": "**/*.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "css/**/*",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "js/**/*",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "images/**/*",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "components/**/*",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/index.html",
+      "status": 301,
+      "headers": { "Location": "/" }
+    },
+    {
+      "src": "/(.*)\\.html$",
+      "dest": "/$1.html"
+    }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, must-revalidate"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(css|js)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/admission",
+      "destination": "/pages/admission/index.html"
+    },
+    {
+      "source": "/academics",
+      "destination": "/pages/academics/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/pages/about/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/pages/contact/index.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/pages/contact/faq.html"
+    }
+  ]
+}

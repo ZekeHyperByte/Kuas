@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:kuas.ac.jp)",
+      "Bash(mkdir:*)",
+      "Bash(tree:*)",
+      "Bash(chmod:*)",
+      "Bash(./download-assets.sh)",
+      "Bash(find:*)",
+      "Bash(awk:*)",
+      "WebFetch(domain:www.kuas.ac.jp)",
+      "Bash(python test-server.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
